@@ -1,0 +1,18 @@
+# Auto normalize line endings to LF in repo
+* text=auto eol=lf
+
+# Treat JS/JSON/HTML/CSS files as text and normalize line endings
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+
+# Ensure Shell/Bash files use LF
+*.sh text eol=lf
+
+# Binary files (no end-of-line normalization)
+*.png binary
+*.jpg binary
+*.svg binary
+*.ico binary
